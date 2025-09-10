@@ -1,5 +1,5 @@
 <resources>
     <string name="app_name">OlympoTV</string>
-    <string name="title_activity_main2">MainActivity2</string>
     <string name="title_activity_main">MainActivity</string>
+    <string name="button_start">COMEÇAR A USAR</string>
 </resources>
