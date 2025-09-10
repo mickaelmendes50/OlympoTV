@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Button
+import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
@@ -23,6 +24,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import co.mesquitalabs.olympotv.R
+import co.mesquitalabs.olympotv.presentation.ui.theme.OlympoGoldLight
 
 @Composable
 fun Introduction(
@@ -63,19 +65,18 @@ fun Introduction(
             Column(horizontalAlignment = Alignment.CenterHorizontally,
                 modifier = Modifier.padding(horizontal = 16.dp)) {
                 Text(
-                    text = "O melhor do cinema reunido aqui!",
-                    style = TextStyle(
-                        fontSize = 24.sp,
+                    text = stringResource(R.string.title_intro),
+                    style = MaterialTheme.typography.headlineSmall.copy(
                         fontWeight = FontWeight.Bold,
-                        color = Color(0xffeac366),
+                        color = OlympoGoldLight,
                     ),
                     textAlign = TextAlign.Center
                 )
                 Text(
-                    text = "Assista os melhores filmes de todas as plataformas de streaming.",
-                    style = TextStyle(
+                    text = stringResource(R.string.title_summary),
+                    style = MaterialTheme.typography.bodyMedium.copy(
                         fontSize = 20.sp,
-                        color = Color(0xffeac366),
+                        color = MaterialTheme.colorScheme.onPrimary,
                     ),
                     textAlign = TextAlign.Center
                 )

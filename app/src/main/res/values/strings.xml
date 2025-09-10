@@ -2,4 +2,6 @@
     <string name="app_name">OlympoTV</string>
     <string name="title_activity_main">MainActivity</string>
     <string name="button_start">COMEÇAR A USAR</string>
+    <string name="title_intro">O melhor do cinema reunido aqui!</string>
+    <string name="title_summary">Assista os melhores filmes de todas as plataformas de streaming.</string>
 </resources>
